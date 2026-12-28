@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Get a Quote · Joey Don</title>
+  <meta name="description" content="Build a custom UGC quote with Joey Don." />
+  <link rel="canonical" href="https://quote.joeydon.com/" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      background: #faf7f4;
+    }
+    #quote-frame {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    #loading {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #8a8178;
+      font-size: 1rem;
+      background: #faf7f4;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">Loading the quote builder…</div>
+  <iframe
+    id="quote-frame"
+    src="https://quote-builder-by-iamjoeydon.fuser.app/"
+    title="Get a Quote"
+    allow="clipboard-read; clipboard-write; camera; microphone; geolocation; autoplay; fullscreen"
+    allowfullscreen
+    referrerpolicy="no-referrer-when-downgrade"
+    onload="var l=document.getElementById('loading'); if(l) l.style.display='none';"
+  ></iframe>
+</body>
+</html>
